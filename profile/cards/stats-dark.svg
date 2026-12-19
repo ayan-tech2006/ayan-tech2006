@@ -32,11 +32,8 @@
     <g>
       <rect x="30" y="25" width="11" height="11" rx="2.5" fill="#E1141A"/>
       <text x="50" y="35.5" font-size="14" font-weight="700" fill="#FBF3EC" letter-spacing="0.4">stats</text>
+      <text x="598" y="35" text-anchor="end" font-size="12.5" fill="#A98F8B">log scale</text>
       
-      <g transform="translate(490, 20)">
-         <rect width="108" height="22" rx="6" fill="#1E1011" stroke="#2E1A1C" stroke-width="1"/>
-         <text x="54" y="14.5" text-anchor="middle" font-size="10.5" fill="#A98F8B" letter-spacing="0.3">Sample data</text>
-       </g>
       <line x1="30" y1="52" x2="600" y2="52" stroke="#2E1A1C" stroke-width="1"/>
     </g>
     <line x1="36" y1="302" x2="594" y2="302" stroke="#2E1A1C" stroke-width="1"/>
@@ -53,39 +50,25 @@
         <rect class="sb rm-show" style="animation-delay:0.48s" x="76" y="142" width="70" height="14" rx="3.5" fill="#E1141A"/>
         <rect class="sb rm-show" style="animation-delay:0.54s" x="76" y="124" width="70" height="14" rx="3.5" fill="#E1141A"/>
         <rect class="sb rm-show" style="animation-delay:0.60s" x="76" y="106" width="70" height="14" rx="3.5" fill="#FF5A5E"/>
-        <text class="sn rm-show" style="animation-delay:0.74s" x="111" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">342</text>
+        <text class="sn rm-show" style="animation-delay:0.74s" x="111" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">381</text>
         <text x="111" y="326" text-anchor="middle" font-size="12.5" fill="#A98F8B">Commits</text>
       </g>
     
       <g>
-        <rect class="sb rm-show" style="animation-delay:0.14s" x="178" y="286" width="70" height="14" rx="3.5" fill="#5A0D12"/>
-        <rect class="sb rm-show" style="animation-delay:0.20s" x="178" y="268" width="70" height="14" rx="3.5" fill="#9A1218"/>
-        <rect class="sb rm-show" style="animation-delay:0.26s" x="178" y="250" width="70" height="14" rx="3.5" fill="#9A1218"/>
-        <rect class="sb rm-show" style="animation-delay:0.32s" x="178" y="232" width="70" height="14" rx="3.5" fill="#E1141A"/>
-        <rect class="sb rm-show" style="animation-delay:0.38s" x="178" y="214" width="70" height="14" rx="3.5" fill="#E1141A"/>
-        <rect class="sb rm-show" style="animation-delay:0.44s" x="178" y="196" width="70" height="14" rx="3.5" fill="#FF5A5E"/>
-        <text class="sn rm-show" style="animation-delay:0.58s" x="213" y="182" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">18</text>
+        <rect x="178" y="294" width="70" height="6" rx="2.5" fill="#24100F"/>
+        <text class="sn rm-show" style="animation-delay:0.22s" x="213" y="284" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">0</text>
         <text x="213" y="326" text-anchor="middle" font-size="12.5" fill="#A98F8B">PRs</text>
       </g>
     
       <g>
-        <rect class="sb rm-show" style="animation-delay:0.28s" x="280" y="286" width="70" height="14" rx="3.5" fill="#5A0D12"/>
-        <rect class="sb rm-show" style="animation-delay:0.34s" x="280" y="268" width="70" height="14" rx="3.5" fill="#9A1218"/>
-        <rect class="sb rm-show" style="animation-delay:0.40s" x="280" y="250" width="70" height="14" rx="3.5" fill="#9A1218"/>
-        <rect class="sb rm-show" style="animation-delay:0.46s" x="280" y="232" width="70" height="14" rx="3.5" fill="#E1141A"/>
-        <rect class="sb rm-show" style="animation-delay:0.52s" x="280" y="214" width="70" height="14" rx="3.5" fill="#FF5A5E"/>
-        <text class="sn rm-show" style="animation-delay:0.66s" x="315" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">11</text>
+        <rect x="280" y="294" width="70" height="6" rx="2.5" fill="#24100F"/>
+        <text class="sn rm-show" style="animation-delay:0.36s" x="315" y="284" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">0</text>
         <text x="315" y="326" text-anchor="middle" font-size="12.5" fill="#A98F8B">Issues</text>
       </g>
     
       <g>
-        <rect class="sb rm-show" style="animation-delay:0.42s" x="382" y="286" width="70" height="14" rx="3.5" fill="#5A0D12"/>
-        <rect class="sb rm-show" style="animation-delay:0.48s" x="382" y="268" width="70" height="14" rx="3.5" fill="#9A1218"/>
-        <rect class="sb rm-show" style="animation-delay:0.54s" x="382" y="250" width="70" height="14" rx="3.5" fill="#9A1218"/>
-        <rect class="sb rm-show" style="animation-delay:0.60s" x="382" y="232" width="70" height="14" rx="3.5" fill="#E1141A"/>
-        <rect class="sb rm-show" style="animation-delay:0.66s" x="382" y="214" width="70" height="14" rx="3.5" fill="#E1141A"/>
-        <rect class="sb rm-show" style="animation-delay:0.72s" x="382" y="196" width="70" height="14" rx="3.5" fill="#FF5A5E"/>
-        <text class="sn rm-show" style="animation-delay:0.86s" x="417" y="182" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">24</text>
+        <rect x="382" y="294" width="70" height="6" rx="2.5" fill="#24100F"/>
+        <text class="sn rm-show" style="animation-delay:0.50s" x="417" y="284" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">0</text>
         <text x="417" y="326" text-anchor="middle" font-size="12.5" fill="#A98F8B">Stars</text>
       </g>
     
@@ -95,7 +78,7 @@
         <rect class="sb rm-show" style="animation-delay:0.68s" x="484" y="250" width="70" height="14" rx="3.5" fill="#9A1218"/>
         <rect class="sb rm-show" style="animation-delay:0.74s" x="484" y="232" width="70" height="14" rx="3.5" fill="#E1141A"/>
         <rect class="sb rm-show" style="animation-delay:0.80s" x="484" y="214" width="70" height="14" rx="3.5" fill="#FF5A5E"/>
-        <text class="sn rm-show" style="animation-delay:0.94s" x="519" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">17</text>
+        <text class="sn rm-show" style="animation-delay:0.94s" x="519" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#FBF3EC">18</text>
         <text x="519" y="326" text-anchor="middle" font-size="12.5" fill="#A98F8B">Repos</text>
       </g>
   
