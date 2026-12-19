@@ -1,0 +1,136 @@
+{
+  "username": "ayan-tech2006",
+  "headerName": "AYAN",
+  "fullName": "Muhammad Ayan Khan",
+  "role": "Software Engineering student building web & Android apps",
+  "location": "Pakistan",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "x": 0.17,
+    "y": 0.05,
+    "size": 0.71,
+    "removeBackground": true
+  },
+  "about": [
+    {
+      "message": "building BeastSports.pk web platform & admin panel",
+      "date": "2026"
+    },
+    {
+      "message": "building a paper-testing crypto signal bot in TS & Python",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "shipped Haider Sports e-commerce store with Supabase",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "built the BEASTNEWAPP Android app in Kotlin",
+      "date": "Jun 2026"
+    },
+    {
+      "message": "started shipping public repos on GitHub",
+      "date": "Feb 2026"
+    },
+    {
+      "message": "init: Software Engineering @ Riphah International University",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Android", "icon": "android" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "beastsports.pk-web",
+      "url": "https://github.com/ayan-tech2006/beastsports.pk-web",
+      "description": "Sports storefront & web platform built with React, Vite, TypeScript and Supabase.",
+      "language": "TypeScript",
+      "tags": ["react", "vite", "supabase"]
+    },
+    {
+      "name": "trading_bot",
+      "url": "https://github.com/ayan-tech2006/trading_bot",
+      "description": "Paper-testing BTC/USDT signal bot using EMA, RSI and ATR with Supabase tracking.",
+      "language": "TypeScript",
+      "tags": ["freqtrade", "python", "supabase"]
+    },
+    {
+      "name": "HAIDER-SPORTS",
+      "url": "https://github.com/ayan-tech2006/HAIDER-SPORTS",
+      "description": "Sports e-commerce store with cart, checkout, order tracking and admin panel.",
+      "language": "JavaScript",
+      "tags": ["ecommerce", "supabase", "netlify"]
+    },
+    {
+      "name": "BEASTNEWAPP",
+      "url": "https://github.com/ayan-tech2006/BEASTNEWAPP",
+      "description": "Native Android application built in Kotlin with Gradle Kotlin DSL.",
+      "language": "Kotlin",
+      "tags": ["android", "kotlin", "mobile"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@ayan-tech2006",
+      "url": "https://github.com/ayan-tech2006",
+      "icon": "github"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "ayan-tech2006.github.io",
+      "url": "https://ayan-tech2006.github.io",
+      "icon": "globe"
+    },
+    {
+      "label": "BeastSports",
+      "handle": "featured project",
+      "url": "https://github.com/ayan-tech2006/beastsports.pk-web",
+      "icon": "rocket"
+    },
+    {
+      "label": "Repos",
+      "handle": "all public code",
+      "url": "https://github.com/ayan-tech2006?tab=repositories",
+      "icon": "code"
+    }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#FBF3EC",
+      "panel": "#F5E9E0",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#FBF3EC", "#F6D9D3", "#F2B2A9", "#EC7C73", "#E1141A", "#B20E14", "#6E070B"],
+      "langPalette": ["#E1141A", "#9A0B10", "#F08A80", "#C94C4C", "#F7C6BF", "#7A5E5A"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "panel": "#1E1011",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#3D0A0E", "#640D13", "#9A1218", "#CC151B", "#E83237", "#FF8588"],
+      "langPalette": ["#FF5A5E", "#E1141A", "#9A1218", "#F08A80", "#5A0D12", "#A98F8B"]
+    }
+  }
+}
